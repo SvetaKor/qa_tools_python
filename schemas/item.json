@@ -1,0 +1,8 @@
+{
+  "item_id":     {"type": "uuid"},
+  "item_name":   {"type": "string", "min_len": 3, "max_len": 30},
+  "rarity":      {"type": "string", "min_len": 6, "max_len": 10},
+  "damage":      {"type": "integer", "min": 1, "max": 500},
+  "weight":      {"type": "integer", "min": 1, "max": 100},
+  "is_stackable":{"type": "boolean"}
+}

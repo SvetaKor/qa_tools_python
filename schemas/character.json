@@ -1,0 +1,9 @@
+{
+  "character_id": {"type": "uuid"},
+  "name":         {"type": "string", "min_len": 3, "max_len": 20},
+  "class":        {"type": "string", "min_len": 4, "max_len": 12},
+  "level":        {"type": "integer", "min": 1, "max": 60},
+  "health":       {"type": "integer", "min": 1, "max": 1000},
+  "mana":         {"type": "integer", "min": 0, "max": 500},
+  "is_alive":     {"type": "boolean"}
+}

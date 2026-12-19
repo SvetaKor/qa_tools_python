@@ -1,0 +1,9 @@
+Mono path[0] = '/data/app/.../Managed'
+Initialize engine version: 2022.3.10f1
+[2026-10-23 12:00:01] NullReferenceException: Object reference not set to an instance of an object
+  at PlayerController.Update () [0x00000] in <hash>:0
+[2026-10-23 12:00:02] WARN: Low FPS detected
+[2026-10-23 12:00:03] ArgumentException: Value cannot be null.
+[2026-10-23 12:00:04] NullReferenceException: Object reference not set to an instance of an object
+  at EnemyAI.Update () [0x00000] in <hash>:0
+[2026-10-23 12:00:05] ERROR: Failed to load texture 'player_skin'

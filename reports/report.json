@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-19T07:20:39.212924+00:00",
+  "metadata": {
+    "project": "Game X",
+    "build": "1.0.0 (#1)"
+  },
+  "summary": {
+    "total_test_runs": 3,
+    "by_result": {
+      "passed": 3,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 0,
+      "other": 0
+    },
+    "pass_rate_percent": 100.0
+  },
+  "defects": {
+    "total": 0,
+    "by_priority": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0,
+      "Unknown": 0
+    }
+  },
+  "details": {
+    "failed_test_cases": [],
+    "high_priority_defects": []
+  }
+}

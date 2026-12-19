@@ -1,0 +1,7 @@
+[
+  {"test_case_id": "TC-001", "result": "PASSED"},
+  {"test_case_id": "TC-002", "result": "PASSED"},
+  {"test_case_id": "TC-003", "result": "FAILED"},
+  {"test_case_id": "TC-004", "result": "PASSED"},
+  {"test_case_id": "TC-005", "result": "SKIPPED"}
+]

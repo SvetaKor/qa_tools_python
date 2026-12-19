@@ -1,0 +1,802 @@
+[
+  {
+    "item_id": "ujOeHwdF-cAef-AZhn-M6Jy-8c1rihtYlKNx",
+    "item_name": "SIMEGWC5wplWfsEvBLeF",
+    "rarity": "UjEcPVJ",
+    "damage": 449,
+    "weight": 41,
+    "is_stackable": false
+  },
+  {
+    "item_id": "RKJC06DP-dRO9-YrxP-bCkh-dVipy2eBI2Y1",
+    "item_name": "R9QxofjOaZl",
+    "rarity": "azwJ7QFM",
+    "damage": 347,
+    "weight": 95,
+    "is_stackable": true
+  },
+  {
+    "item_id": "C27QIyyD-yl9B-gLgJ-H6Me-mxN7LDhE8Dti",
+    "item_name": "vqZkb6GjHbG81RqwkVHWunY90X",
+    "rarity": "ToGwbbrqQ",
+    "damage": 490,
+    "weight": 45,
+    "is_stackable": false
+  },
+  {
+    "item_id": "YSv8egDu-D9La-4vNZ-hySm-3ANf6SCUfj9b",
+    "item_name": "4YjZ8OvIia8OG5A2Znpso",
+    "rarity": "uHZdT3PYGZ",
+    "damage": 450,
+    "weight": 65,
+    "is_stackable": true
+  },
+  {
+    "item_id": "GGbBlaXk-DSIu-GIWg-IprV-FIV4BLFFQCHD",
+    "item_name": "R26qI60ihB",
+    "rarity": "PAnshW",
+    "damage": 482,
+    "weight": 92,
+    "is_stackable": false
+  },
+  {
+    "item_id": "i27n7yE9-ZkAF-vmtS-bIBb-uMFd9W8gqcWq",
+    "item_name": "Y0P6zHF",
+    "rarity": "RfdQAe6NX",
+    "damage": 43,
+    "weight": 78,
+    "is_stackable": true
+  },
+  {
+    "item_id": "e1CvI5qi-Gogk-dmts-VrFl-vbpaTIlD5gYA",
+    "item_name": "H38tnom2Ti98ZaM2Ad",
+    "rarity": "1PrpsCjBq",
+    "damage": 493,
+    "weight": 43,
+    "is_stackable": false
+  },
+  {
+    "item_id": "p7twaxDF-mFaq-fycb-soKG-UOS2yu9jSNcZ",
+    "item_name": "MTYiGFZXZK3QQobiwgZ",
+    "rarity": "dbGpqCe53f",
+    "damage": 270,
+    "weight": 9,
+    "is_stackable": false
+  },
+  {
+    "item_id": "peqTmT8E-xDQV-MNej-pUsJ-adqPQPsGCCh3",
+    "item_name": "tfDreF99x",
+    "rarity": "efUqwLN",
+    "damage": 144,
+    "weight": 15,
+    "is_stackable": false
+  },
+  {
+    "item_id": "o3EbaEBs-ivt0-aU0h-5S3r-xy9KwArcgZr6",
+    "item_name": "8BtVWAbVy2",
+    "rarity": "ISdTBUNrd5",
+    "damage": 66,
+    "weight": 22,
+    "is_stackable": false
+  },
+  {
+    "item_id": "zrpTOzoD-PhNe-FYIC-uVAH-pkItwYmb1xUn",
+    "item_name": "udr7hFN1nqp",
+    "rarity": "OAtY8hAVX",
+    "damage": 496,
+    "weight": 76,
+    "is_stackable": false
+  },
+  {
+    "item_id": "ay5Z18pg-jGQ6-SOVC-IcWo-5OshpNRgeGKy",
+    "item_name": "XaH9rt0pGH",
+    "rarity": "7RtbEP",
+    "damage": 216,
+    "weight": 11,
+    "is_stackable": false
+  },
+  {
+    "item_id": "oAwERSwy-as0e-EmVm-Cq3g-ML3E4dK5dbKz",
+    "item_name": "dy32T95ul6UbPxxukarv7h7mw",
+    "rarity": "YAdDx5lw",
+    "damage": 460,
+    "weight": 61,
+    "is_stackable": true
+  },
+  {
+    "item_id": "NpMzxCXd-mdLw-u7cU-Q5sS-KX6eZgSCWW4Y",
+    "item_name": "5lXTZVL",
+    "rarity": "1CWKFyjz",
+    "damage": 333,
+    "weight": 5,
+    "is_stackable": false
+  },
+  {
+    "item_id": "Iu829qff-ESBo-zMPU-0Ph0-sJxTmppj2Juy",
+    "item_name": "FoYO9gDY04",
+    "rarity": "2odLZm",
+    "damage": 39,
+    "weight": 48,
+    "is_stackable": true
+  },
+  {
+    "item_id": "BqW6gKMn-wimp-LOma-uQlt-mXHdgyINfkRz",
+    "item_name": "PzdU2zbVXNyz",
+    "rarity": "AjhfJw",
+    "damage": 396,
+    "weight": 21,
+    "is_stackable": true
+  },
+  {
+    "item_id": "aIN4fMwF-jrG5-gEX7-mh68-Dd5y4MZjWnz0",
+    "item_name": "DJc6jwj8Yl20PPuyC0WOtpywFla9C",
+    "rarity": "VWClDghAf",
+    "damage": 227,
+    "weight": 65,
+    "is_stackable": true
+  },
+  {
+    "item_id": "ci5tSeU3-OWbe-MQgi-2rYX-QSnZLpuM4Cp7",
+    "item_name": "mqFtclj6Q3kWhGNw2I",
+    "rarity": "Q3pH1Txxwj",
+    "damage": 170,
+    "weight": 98,
+    "is_stackable": true
+  },
+  {
+    "item_id": "BkUcYpN9-KPta-cjMA-F3io-ObawgwnKKmMD",
+    "item_name": "aXRBdiP",
+    "rarity": "yqaNIvOB",
+    "damage": 480,
+    "weight": 67,
+    "is_stackable": false
+  },
+  {
+    "item_id": "p4cGzodW-aI6i-mLFN-Ykts-d3WSa0UCTCog",
+    "item_name": "Nh356qdNQQ",
+    "rarity": "8s53fFk40m",
+    "damage": 82,
+    "weight": 96,
+    "is_stackable": false
+  },
+  {
+    "item_id": "lyLx0580-HDGa-b7o2-WyKJ-kcgMk8RbiNce",
+    "item_name": "eKwY",
+    "rarity": "3e146gmgc0",
+    "damage": 416,
+    "weight": 97,
+    "is_stackable": true
+  },
+  {
+    "item_id": "ZNrggUmt-Abpr-Swt7-F0Mb-zBVvRHn1fYka",
+    "item_name": "rUdvfRZ7K",
+    "rarity": "q6rnREgNfW",
+    "damage": 357,
+    "weight": 72,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Mwyy3f3b-mq3F-x2oC-GUUO-vuj0PUkBVJhC",
+    "item_name": "olsR0jjpuGjul8Tg7gx8XTAmN",
+    "rarity": "r2Ca0B",
+    "damage": 114,
+    "weight": 65,
+    "is_stackable": false
+  },
+  {
+    "item_id": "CiLzT4AJ-UAoS-2VR0-QNCt-MgAWSNpACMzP",
+    "item_name": "lOWyE8cHjW6GgJHSFNZGz6nQyVh9wd",
+    "rarity": "xde4MPJg",
+    "damage": 156,
+    "weight": 95,
+    "is_stackable": false
+  },
+  {
+    "item_id": "6GnXyniW-YNDI-o7vN-YYDs-HhZv0qxpAlaS",
+    "item_name": "wOtEMf3jsxf",
+    "rarity": "4WiZNaa7Op",
+    "damage": 52,
+    "weight": 75,
+    "is_stackable": true
+  },
+  {
+    "item_id": "0lCWmyHL-Q8f3-INsE-ne0P-hhzZDIE4RpkL",
+    "item_name": "a0DIP0xz7eNNbLQ5u8FE3cSMu1",
+    "rarity": "vWI4rvpd",
+    "damage": 149,
+    "weight": 38,
+    "is_stackable": false
+  },
+  {
+    "item_id": "ZzFqF8OX-utsK-NWcS-2Hds-al5LOW4LMMRK",
+    "item_name": "fcNMkP1Ag5a2itS1lcbJJ4EG",
+    "rarity": "VARzeQ",
+    "damage": 305,
+    "weight": 76,
+    "is_stackable": true
+  },
+  {
+    "item_id": "DzgNnjaa-Qh7f-1hbS-pTld-VS1TfMRC5p7S",
+    "item_name": "d2Q",
+    "rarity": "etTk1EdwJB",
+    "damage": 347,
+    "weight": 22,
+    "is_stackable": true
+  },
+  {
+    "item_id": "7h7kXDWC-qUur-MOXL-1Saj-ZK8pyxVoBQtq",
+    "item_name": "KY3cZY1J",
+    "rarity": "8XHWEHHE",
+    "damage": 196,
+    "weight": 26,
+    "is_stackable": true
+  },
+  {
+    "item_id": "tdyR5Kax-HHwd-yGqZ-tFmn-fXrJwW1p5E1x",
+    "item_name": "WjLvGbc91EJqWA6VY",
+    "rarity": "pcmlfdI",
+    "damage": 446,
+    "weight": 91,
+    "is_stackable": false
+  },
+  {
+    "item_id": "E031N5Rf-tof5-Fl0w-oSk6-6dIb4pFTVDgt",
+    "item_name": "6Ps",
+    "rarity": "BODxyxxBY4",
+    "damage": 457,
+    "weight": 2,
+    "is_stackable": false
+  },
+  {
+    "item_id": "Smc5n513-iBg5-0MCv-ZDMi-ndSIi1qzjq0u",
+    "item_name": "qgCDjFNW",
+    "rarity": "IZhU8Aq",
+    "damage": 123,
+    "weight": 31,
+    "is_stackable": true
+  },
+  {
+    "item_id": "yzkZ8iNB-FFBW-6rwc-zrl0-GokLZ3TVkiPM",
+    "item_name": "KmeTzSdYu",
+    "rarity": "fzViPpI9c",
+    "damage": 360,
+    "weight": 48,
+    "is_stackable": true
+  },
+  {
+    "item_id": "w58ewpZ4-W1J3-sgTB-bXip-fMktI7b5TqZN",
+    "item_name": "GRg1SchEFrhziK1jJ",
+    "rarity": "kZ6yA0Gy6",
+    "damage": 398,
+    "weight": 47,
+    "is_stackable": false
+  },
+  {
+    "item_id": "yZS0I9ty-IujQ-v1Pa-glum-PnAy9Cc88c1M",
+    "item_name": "MMXcghaochvkd753fK5BF24J",
+    "rarity": "pfH0LJOm",
+    "damage": 364,
+    "weight": 47,
+    "is_stackable": false
+  },
+  {
+    "item_id": "3sDYbulH-8y5k-7uuq-2ndb-ILvOGZvVG9Q5",
+    "item_name": "uvPM0YGTUVDWR4h1",
+    "rarity": "zIhy9j",
+    "damage": 436,
+    "weight": 36,
+    "is_stackable": true
+  },
+  {
+    "item_id": "xCCSsyIx-tW0E-Blsi-JKf5-u0Z7mA4acJE5",
+    "item_name": "tMBZTACcPCaeozFO5jlAyV3KQUf",
+    "rarity": "t8ZFg3QY",
+    "damage": 261,
+    "weight": 54,
+    "is_stackable": true
+  },
+  {
+    "item_id": "GYm3zdJg-JNSQ-aaSI-4yga-bkVJ23FimLjG",
+    "item_name": "ggkGZMYdaVuSvkqg4Kv",
+    "rarity": "MbnyVcdon",
+    "damage": 82,
+    "weight": 76,
+    "is_stackable": true
+  },
+  {
+    "item_id": "t3YsL7E6-pySn-t2EX-pkwl-8sIhHxyehZvp",
+    "item_name": "CvBrbXoim",
+    "rarity": "ZhBZXjvSx7",
+    "damage": 107,
+    "weight": 39,
+    "is_stackable": false
+  },
+  {
+    "item_id": "FoCiRq3K-wpLn-2hFH-qVxO-Jtyfk0tPgIwF",
+    "item_name": "lSfrYyw0CMM1",
+    "rarity": "kwXQ3bRC",
+    "damage": 434,
+    "weight": 52,
+    "is_stackable": false
+  },
+  {
+    "item_id": "4gsqLnPz-LAUj-TIN6-JoEG-5PJ6gVO32KR8",
+    "item_name": "gXn4UfRyUZrf6A5QTZMCdRAF",
+    "rarity": "El7ZIkk",
+    "damage": 400,
+    "weight": 82,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Hpdwzmti-RPoo-FB6v-s2iI-uYHVkPLCVZhr",
+    "item_name": "Ec3sgt7kBJrIcD",
+    "rarity": "fS8IgEAlH",
+    "damage": 5,
+    "weight": 46,
+    "is_stackable": true
+  },
+  {
+    "item_id": "NM5Oppib-W0sl-N05k-WZUu-lZtwIwZocJMY",
+    "item_name": "ydnAT9LMioiNy80DnxbLZFied",
+    "rarity": "3da7kSxaX",
+    "damage": 346,
+    "weight": 45,
+    "is_stackable": true
+  },
+  {
+    "item_id": "DHGAHMjy-LfYS-uOJA-wOi1-GN0nTQjJI6wo",
+    "item_name": "yhl3Hg1pfGpEIoJhF",
+    "rarity": "J0QXiFFZ6M",
+    "damage": 492,
+    "weight": 93,
+    "is_stackable": true
+  },
+  {
+    "item_id": "CQH8lDfx-Mzcc-R7Ch-i4f9-mhTvw0XTapoF",
+    "item_name": "6ScLgIXh5PplBZKhbgX",
+    "rarity": "j52PZKp",
+    "damage": 354,
+    "weight": 98,
+    "is_stackable": false
+  },
+  {
+    "item_id": "6avjF2Xc-lYQy-Dj0y-2Leu-n3KckwDJyvaJ",
+    "item_name": "op2LNTixd9wJK",
+    "rarity": "9cIV2WN",
+    "damage": 325,
+    "weight": 13,
+    "is_stackable": false
+  },
+  {
+    "item_id": "XXoXie7v-w0p2-SuRP-2WF3-Y9jm3PzyV5Ki",
+    "item_name": "tTI6v5KelJ9wWA1eE3rpbkqRny",
+    "rarity": "3rFgodh",
+    "damage": 25,
+    "weight": 11,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Y2vilH2N-5nuU-OzQu-dzcM-uELpCa5I9dMS",
+    "item_name": "jbnG0wwvQ1j8J",
+    "rarity": "TpSVWtV",
+    "damage": 362,
+    "weight": 59,
+    "is_stackable": false
+  },
+  {
+    "item_id": "wGqpIgY8-jMy8-6MhH-mWqL-T311WGvRB1n4",
+    "item_name": "ynWbOaY4Pvox4xO1bbRovuAr2E8X",
+    "rarity": "11qUZruE3",
+    "damage": 83,
+    "weight": 41,
+    "is_stackable": false
+  },
+  {
+    "item_id": "ndW0TcVB-Ai6Q-Xj4i-sFvU-CyzNPyu3KmMa",
+    "item_name": "FoAgb9t",
+    "rarity": "hEiAlQ",
+    "damage": 76,
+    "weight": 82,
+    "is_stackable": true
+  },
+  {
+    "item_id": "G07e808n-eRaq-7mcW-7quc-Cruz9UqAHxjV",
+    "item_name": "X3NoF9RT9ZPfMcSz",
+    "rarity": "uOIt8aU0FK",
+    "damage": 195,
+    "weight": 31,
+    "is_stackable": false
+  },
+  {
+    "item_id": "wd8qOZeX-P5Vq-01vK-J9eU-wmkwPjPl61O4",
+    "item_name": "xZYhjpgwXGCfy",
+    "rarity": "RBDXVjQwG",
+    "damage": 122,
+    "weight": 80,
+    "is_stackable": false
+  },
+  {
+    "item_id": "GXpIaqKt-H4pq-BGEf-h7sW-5SxcU8ALpo0i",
+    "item_name": "l8SxPueUxGE3UbKCC0zD3B",
+    "rarity": "iUaomH5su",
+    "damage": 199,
+    "weight": 99,
+    "is_stackable": false
+  },
+  {
+    "item_id": "hneYgfUI-dQSD-dQzK-9Y2j-uGa9rqtp1IFA",
+    "item_name": "tpxB",
+    "rarity": "pmdHxCEKwX",
+    "damage": 103,
+    "weight": 59,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Tae6ZcnB-mm8L-zTmm-l1hi-2YEaSTknSUXH",
+    "item_name": "j4mgfW6z",
+    "rarity": "RBA15ijB",
+    "damage": 389,
+    "weight": 30,
+    "is_stackable": false
+  },
+  {
+    "item_id": "RStpIn6P-o8uj-sORm-jluy-cvOnOGeEbW34",
+    "item_name": "E1LHfiq30",
+    "rarity": "JsJgamj",
+    "damage": 154,
+    "weight": 7,
+    "is_stackable": true
+  },
+  {
+    "item_id": "uBpUlWse-IfIW-KCcF-gOiJ-vxPkk6u02Djf",
+    "item_name": "hEHhDkHFwm",
+    "rarity": "I94THofgd",
+    "damage": 406,
+    "weight": 90,
+    "is_stackable": true
+  },
+  {
+    "item_id": "QoUjqbyG-s3fJ-oKWS-dpL8-cMQYvYC5a6zz",
+    "item_name": "WjFkX",
+    "rarity": "m5QRea2",
+    "damage": 20,
+    "weight": 64,
+    "is_stackable": false
+  },
+  {
+    "item_id": "4UNmM0Wf-Svk7-PUiZ-64UZ-XKAZW1s7G6h8",
+    "item_name": "XU0oKI2J53dPyMVvx6oPXP4AssL6",
+    "rarity": "zLCunv0Ms",
+    "damage": 46,
+    "weight": 35,
+    "is_stackable": true
+  },
+  {
+    "item_id": "RBOYhQcZ-lq7w-n3L3-yE7F-9lZkGak6CYpv",
+    "item_name": "9TUPiU",
+    "rarity": "PeMB7wON",
+    "damage": 193,
+    "weight": 67,
+    "is_stackable": true
+  },
+  {
+    "item_id": "4Ew8dZQI-BU3T-Ucui-73iK-JcyUNrVsHA8O",
+    "item_name": "6NE8w3uZEcH3mYdtGQ4K8WwQq3DM",
+    "rarity": "yQwtXDg5M",
+    "damage": 257,
+    "weight": 53,
+    "is_stackable": true
+  },
+  {
+    "item_id": "WtjUDIPU-rw4G-rNqV-cZJv-6qpeIUQzYgtN",
+    "item_name": "NQWy6UvyXvl2GGP3ivezF0PJzJ",
+    "rarity": "WQ0in0oh",
+    "damage": 145,
+    "weight": 5,
+    "is_stackable": false
+  },
+  {
+    "item_id": "2iRRLreL-Zqnn-fP8X-wReZ-uaNirdBIYcZg",
+    "item_name": "s67GoIYr8J",
+    "rarity": "nkYqx7",
+    "damage": 141,
+    "weight": 93,
+    "is_stackable": true
+  },
+  {
+    "item_id": "KyFKo19X-7u9e-DiCQ-RCvl-yrmTGBmRmqIR",
+    "item_name": "U65SSdma1SNq",
+    "rarity": "MJtvgTQA",
+    "damage": 16,
+    "weight": 92,
+    "is_stackable": false
+  },
+  {
+    "item_id": "Vv1w2Efu-t380-Gpyv-O6lr-YGWSj3BigTGb",
+    "item_name": "ZWCc3HeuM2ENmp4xgKhmCKNRBeSdD",
+    "rarity": "O19SD2LhE",
+    "damage": 196,
+    "weight": 9,
+    "is_stackable": true
+  },
+  {
+    "item_id": "X3aJUnTO-p4ma-Cy67-WcIJ-zcDD7V2fiGMu",
+    "item_name": "W34a0IYFMKXedHsyaUb",
+    "rarity": "YChOmAg8Hv",
+    "damage": 49,
+    "weight": 12,
+    "is_stackable": true
+  },
+  {
+    "item_id": "00gwsVjL-8Vae-hQLG-CzLO-4TX4ZSbQ0A2l",
+    "item_name": "BRpsvufB8O5V",
+    "rarity": "rpzbo25u",
+    "damage": 395,
+    "weight": 99,
+    "is_stackable": true
+  },
+  {
+    "item_id": "3XGgZtMw-H7jG-OH6z-4Q7f-nr4aqS9kBQQU",
+    "item_name": "yv7f1NMOTieeyeTHeeISOF25B3p",
+    "rarity": "zQBTf5vZb",
+    "damage": 425,
+    "weight": 29,
+    "is_stackable": true
+  },
+  {
+    "item_id": "1XPral4j-OKOl-ig8x-OJne-a0i7wSiWpwGg",
+    "item_name": "4kV5bO2V0o",
+    "rarity": "qagxwrDEg",
+    "damage": 285,
+    "weight": 92,
+    "is_stackable": false
+  },
+  {
+    "item_id": "fhDkoBhe-wD6I-enUI-171g-6Gok1nfq5CTe",
+    "item_name": "NgrWeRDpFMY3NQbOV",
+    "rarity": "iwy2tc1OOR",
+    "damage": 9,
+    "weight": 77,
+    "is_stackable": false
+  },
+  {
+    "item_id": "3fncBilU-K6yQ-a6oD-F6E9-MnZm9Co7tzvP",
+    "item_name": "JVo",
+    "rarity": "jYLDHx",
+    "damage": 134,
+    "weight": 31,
+    "is_stackable": true
+  },
+  {
+    "item_id": "qz49itUk-AeYW-pJnj-U8Sf-BY74eUkiexsP",
+    "item_name": "FhpOKX37le3JlQpowGPeTMDPX",
+    "rarity": "BvV73C",
+    "damage": 167,
+    "weight": 30,
+    "is_stackable": false
+  },
+  {
+    "item_id": "f8HyiUwR-xEw9-N2hF-2MOD-CuHvVtYQPWyh",
+    "item_name": "VZNNR7mVspYL02KmaHSqeak",
+    "rarity": "aoqS9bh",
+    "damage": 479,
+    "weight": 12,
+    "is_stackable": true
+  },
+  {
+    "item_id": "juGtzDqd-fkfM-RqXT-vEl5-IdjQxSoXXfKl",
+    "item_name": "CDYMZDAa5n0CUFGudobFnSCll",
+    "rarity": "93idCvRQ",
+    "damage": 360,
+    "weight": 40,
+    "is_stackable": false
+  },
+  {
+    "item_id": "tSdLfdFj-52Cm-hFGw-SGWg-exDpPntDSVxB",
+    "item_name": "5MgCNrc84hCMseUVBfyf7drVig",
+    "rarity": "tYLzox",
+    "damage": 414,
+    "weight": 55,
+    "is_stackable": false
+  },
+  {
+    "item_id": "w3CIf66S-xolY-VymW-U4E1-FXbFYR8MtT0Q",
+    "item_name": "zY1JaVL37u0Yqwxvxgo4zN3U",
+    "rarity": "YNd3kjt",
+    "damage": 259,
+    "weight": 84,
+    "is_stackable": false
+  },
+  {
+    "item_id": "x0iHuYv0-02i6-UPOc-1HCv-WW1nvpgubXoe",
+    "item_name": "Ed1Nt",
+    "rarity": "7tN3D3Tt2",
+    "damage": 294,
+    "weight": 14,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Ez2Pmww7-Rh4c-KASA-fGYW-wnUXn29AxS5m",
+    "item_name": "9F8EUa2LxZ3k",
+    "rarity": "4IV1w5",
+    "damage": 107,
+    "weight": 65,
+    "is_stackable": true
+  },
+  {
+    "item_id": "30SSnCjn-jBbi-QLon-MdVX-4kWHoYok28Sg",
+    "item_name": "SSqZ5d6BfeXQiCN9u",
+    "rarity": "9o1wBtN",
+    "damage": 229,
+    "weight": 11,
+    "is_stackable": true
+  },
+  {
+    "item_id": "ltFlDB8E-6DmK-ikeR-7zvA-vQyj1Ja0TvN5",
+    "item_name": "7MjOUaQMQyuJnXj",
+    "rarity": "ylh3XbuDEw",
+    "damage": 459,
+    "weight": 3,
+    "is_stackable": false
+  },
+  {
+    "item_id": "IXu6hpLJ-1bXe-YMa3-rE6x-enTitnBh84gi",
+    "item_name": "5f5AlU1xf2UL8cdhbRNg",
+    "rarity": "gmw6mh1",
+    "damage": 167,
+    "weight": 51,
+    "is_stackable": false
+  },
+  {
+    "item_id": "po89Rklj-vTdG-QcBX-JB2L-uy614IikxQaX",
+    "item_name": "R60wRlxPuDJ8j3l9nPMaJuNIXuJH",
+    "rarity": "19EZcAfz",
+    "damage": 151,
+    "weight": 76,
+    "is_stackable": false
+  },
+  {
+    "item_id": "RaKix2LA-2YfB-wcZs-eqWm-FFGVQOrNtQR7",
+    "item_name": "UiQd",
+    "rarity": "T6v01qFBbf",
+    "damage": 406,
+    "weight": 5,
+    "is_stackable": true
+  },
+  {
+    "item_id": "CDSTv5li-YhlF-uk5D-Wp4n-4L8VNH0Bg4XQ",
+    "item_name": "xODGmqGht343D5IgE8uvfxg8Er",
+    "rarity": "xHtbmhrN",
+    "damage": 289,
+    "weight": 100,
+    "is_stackable": false
+  },
+  {
+    "item_id": "D5m7Pkll-sSRK-AmeF-PUog-rglJPq8fr3QF",
+    "item_name": "3KZamlZg5q2Fu7",
+    "rarity": "9bKRAZ3FA",
+    "damage": 446,
+    "weight": 85,
+    "is_stackable": true
+  },
+  {
+    "item_id": "799MOjTI-w3pi-jjKX-jFJI-zHadAoUoZofD",
+    "item_name": "ADc89d9oc5mqVUv",
+    "rarity": "AtF6pj",
+    "damage": 157,
+    "weight": 56,
+    "is_stackable": false
+  },
+  {
+    "item_id": "5gF5KE9T-UYWr-ccGU-lzom-qCoCRPgzHrwp",
+    "item_name": "PnyQAjeH95gFEmPEYs5YDiDh",
+    "rarity": "RJ8cSX",
+    "damage": 58,
+    "weight": 42,
+    "is_stackable": true
+  },
+  {
+    "item_id": "dKSvRwSr-8Baf-T1Nj-2Shx-Pacv29t4W1K8",
+    "item_name": "W0HtmThvI9MOhbALcshMBxD",
+    "rarity": "HHsZbptQT1",
+    "damage": 364,
+    "weight": 40,
+    "is_stackable": false
+  },
+  {
+    "item_id": "wUTmoWOP-NQqd-wc7G-P7Xo-ugXTEwqES301",
+    "item_name": "rjjNSvdPpckdAjWFg",
+    "rarity": "ByKpbyxa",
+    "damage": 191,
+    "weight": 15,
+    "is_stackable": false
+  },
+  {
+    "item_id": "uQMlbPLs-m14o-KJtc-uNLF-hntzw3h9o1pK",
+    "item_name": "NGIsDSDaPCLkLD7",
+    "rarity": "XgqUB9f",
+    "damage": 237,
+    "weight": 28,
+    "is_stackable": true
+  },
+  {
+    "item_id": "e4lazC4v-wSgG-hrHn-y0LI-qVMS0w9NiPhk",
+    "item_name": "7wy",
+    "rarity": "9mGwqkR",
+    "damage": 85,
+    "weight": 48,
+    "is_stackable": true
+  },
+  {
+    "item_id": "bn7QPEDm-kORq-NiMk-FtIi-DMitQHMWJnBZ",
+    "item_name": "h0EIkd5fMKQFjXe46bMof",
+    "rarity": "H1m3vbuee",
+    "damage": 320,
+    "weight": 93,
+    "is_stackable": true
+  },
+  {
+    "item_id": "dRPsTfm7-L8Ia-drt6-OEL2-xHxXZ6nq7Fis",
+    "item_name": "nn7w",
+    "rarity": "vEMVXRyjE4",
+    "damage": 478,
+    "weight": 52,
+    "is_stackable": true
+  },
+  {
+    "item_id": "Gj4DFWmS-vYfr-NDxJ-nBaX-pZILMhWs1WQY",
+    "item_name": "ZSB0jk3tNArgS0jK",
+    "rarity": "BFZb5mc",
+    "damage": 393,
+    "weight": 83,
+    "is_stackable": true
+  },
+  {
+    "item_id": "HnWsToJO-xDeN-QjIT-g01d-pfpfEpsCxWSh",
+    "item_name": "1hUCEbnvty",
+    "rarity": "yte6FBBVZD",
+    "damage": 92,
+    "weight": 53,
+    "is_stackable": false
+  },
+  {
+    "item_id": "ndn739Fh-Q3Aa-qEjl-Y2AN-5iyasxSGoede",
+    "item_name": "XsHY",
+    "rarity": "fN9sW4",
+    "damage": 361,
+    "weight": 23,
+    "is_stackable": false
+  },
+  {
+    "item_id": "NT3hCEBg-5xmD-SxGI-ZKOq-5jyLwLkjqZhb",
+    "item_name": "cB4sK",
+    "rarity": "gXzFYY",
+    "damage": 187,
+    "weight": 17,
+    "is_stackable": false
+  },
+  {
+    "item_id": "fbFNYILe-r8BK-t7I8-HOsd-gAJnZ1QrJbCu",
+    "item_name": "rNfXEohFFSxz3q8396pY",
+    "rarity": "XiHhYapRwQ",
+    "damage": 476,
+    "weight": 25,
+    "is_stackable": false
+  },
+  {
+    "item_id": "CSfOgDOQ-cl7y-AxRT-OyJF-l67W9C0oUS6Z",
+    "item_name": "qWDtwX00PkjJnugjSn0u0sqyaBxa",
+    "rarity": "Wf6yoKCAP",
+    "damage": 47,
+    "weight": 32,
+    "is_stackable": false
+  },
+  {
+    "item_id": "r8x92h0b-SYRI-YjHq-ylRJ-WML5YJu5xguR",
+    "item_name": "qqAGBCJ5QkhUQRmmPluTDcZ",
+    "rarity": "keCbDz",
+    "damage": 489,
+    "weight": 12,
+    "is_stackable": false
+  }
+]
