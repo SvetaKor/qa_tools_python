@@ -84,8 +84,7 @@ $env:QA_DB_PASSWORD = "qa_tester"
 ### `logs` - парсинг логов
 
 ```bash
-python log_parser.py examples/unity.log --top 10
-python log_parser.py examples/unreal.log --top 5
+python log_parser.py sample.log --top 10
 ```
 
 Вывод: число ошибок, число уникальных типов, топ типов по частоте с примерами сообщений.
@@ -131,7 +130,7 @@ python build_integrity.py path/to/build.zip --build-id 2 --update-status
 ### `runs` - сравнение прогонов
 
 ```bash
-python run_comparator.py examples/prev.json examples/curr.json --output diff.json
+python run_comparator.py runs_results/prev_run.json runs_results/curr_run.json --output diff.json
 python run_comparator.py --from-db --prev-build 1 --curr-build 2 --output diff.json
 ```
 
@@ -141,8 +140,7 @@ python run_comparator.py --from-db --prev-build 1 --curr-build 2 --output diff.j
 ### `report` - формирование отчёта
 
 ```bash
-python report_builder.py examples/prev.json examples/defects.json \
-  --output reports/report.json --project "Game X" --build "1.0.1"
+python report_builder.py runs_results/prev_run.json found_defects/defects.json --output reports/report.json --project "Game X" --build "1.0.1"
 python report_builder.py --from-db --build-id 2 --output reports/report.json
 ```
 
